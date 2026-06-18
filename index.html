@@ -1,61 +1,170 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ANLI-LUGOS - Triple Espresso</title>
-    <link rel="stylesheet" href="./styles/normalize.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>ANLI-LUGOS - Triple Espresso</title>
+        <link rel="stylesheet" href="normalize.css" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Serif:ital,wght@1,400&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <header class="header">
-      <div class="header-logo-container">
-        <img
-          src="./images/logo_coffeeshop_dark.svg"
-          alt="Triple Espresso"
-          class="header-logo"
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Serif:ital,wght@1,400&display=swap"
+            rel="stylesheet"
         />
-      </div>
-      <nav class="nav">
-        <div class="nav-links">
-          <a href="#" class="nav-link">Reservar una mesa</a>
-          <a href="#" class="nav-link">Contactos</a>
-        </div>
-      </nav>
-      <h1 class="header-title">
-        <span class="span-accent">Café de especialidad</span>
-        en Triple Peaks
-      </h1>
-      <p class="header-description">
-        ¡Te damos la bienvenida a nuestra zona de estudio! Aquí tenemos café
-        para darte energía y motivar tu creatividad.
-      </p>
-      <img
-        src="./images/inside_coffee_shop.png"
-        alt="Interior de la cafetería"
-        class="header-image"
-      />
+    </head>
+    <body>
+        <header class="header">
+            <div class="header-logo-container">
+                <img
+                    src="./logo_coffeeshop_dark.svg"
+                    alt="Triple Espresso"
+                    class="header-logo"
+                />
+            </div>
+            <nav class="nav">
+                <div class="nav-links">
+                    <a href="#" class="nav-link">Reservar una mesa</a>
+                    <a href="#" class="nav-link">Contactos</a>
+                </div>
+            </nav>
+            <h1 class="header-title">
+                <span class="span-accent">Café de especialidad</span>
+                en Triple Peaks
+            </h1>
+            <p class="header-description">
+                ¡Te damos la bienvenida a nuestra zona de estudio! Aquí tenemos
+                café para darte energía y motivar tu creatividad.
+            </p>
+            <img
+                src="./inside_coffee_shop.png"
+                alt="Interior de la cafetería"
+                class="header-image"
+            />
 
-      <div class="header-info">
-        <div class="header-hours">
-          <p class="info-text">Horario:</p>
-          <p class="info-text">Lunes a Viernes (de 10:00h a 19:00h)</p>
-          <p class="info-text">Sábados y Domingos (de 11:00h a 18:00h)</p>
-        </div>
-        <div class="header-address">
-          <p class="info-text">Avenida del Éxito 200, Ciudad Triple Peaks</p>
-        </div>
-      </div>
-    </header>
-    <main class="content"></main>
-    <footer class="footer"></footer>
-  </body>
+            <div class="header-info">
+                <div class="header-hours">
+                    <p class="info-text">Horario:</p>
+                    <p class="info-text">
+                        Lunes a Viernes (de 10:00h a 19:00h)
+                    </p>
+                    <p class="info-text">
+                        Sábados y Domingos (de 11:00h a 18:00h)
+                    </p>
+                </div>
+                <div class="header-address">
+                    <p class="info-text">
+                        Avenida del Éxito 200, Ciudad Triple Peaks
+                    </p>
+                </div>
+            </div>
+        </header>
+        <section class="reservation" id="reservation">
+            <h2 class="reservation__title">Reservar una mesa</h2>
+
+            <form class="reservation__form">
+                <fieldset class="reservation__fieldset">
+                    <label class="reservation__label">
+                        Nombre *
+                        <input
+                            class="reservation__input"
+                            type="text"
+                            placeholder="Nombre"
+                            required
+                        />
+                    </label>
+
+                    <label class="reservation__label">
+                        Número de comensales *
+                        <input
+                            class="reservation__input"
+                            type="number"
+                            min="1"
+                            max="8"
+                            placeholder="1-8"
+                            required
+                        />
+                    </label>
+
+                    <label class="reservation__label">
+                        Fecha y hora *
+                        <input
+                            class="reservation__input"
+                            type="datetime-local"
+                            required
+                        />
+                    </label>
+
+                    <label class="reservation__label">
+                        Tu correo electrónico *
+                        <input
+                            class="reservation__input"
+                            type="email"
+                            placeholder="email@email.com"
+                            required
+                        />
+                    </label>
+
+                    <button class="reservation__button" type="submit">
+                        Reservar una mesa
+                    </button>
+
+                    <label
+                        class="reservation__label reservation__label_checkbox"
+                    >
+                        <input
+                            class="reservation__checkbox"
+                            type="checkbox"
+                            required
+                        />
+                        Acepto los términos de uso
+                    </label>
+                </fieldset>
+            </form>
+        </section>
+        <main class="content"></main>
+        <footer class="footer">
+            <div class="footer__circle"></div>
+
+            <div class="footer__content">
+                <img
+                    class="footer__logo"
+                    src="./logo_white.svg"
+                    alt="Triple Espresso"
+                />
+
+                <div class="footer__social">
+                    <h3 class="footer__social-title">Redes sociales</h3>
+
+                    <ul class="footer__list">
+                        <li class="footer__item">
+                            <a class="footer__link" href="#">
+                                <img
+                                    class="footer__icon"
+                                    src="./facebook_white.svg"
+                                    alt="Facebook"
+                                />
+                                Facebook
+                            </a>
+                        </li>
+
+                        <li class="footer__item">
+                            <a class="footer__link" href="#">
+                                <img
+                                    class="footer__icon"
+                                    src="./instagram_white.svg"
+                                    alt="Instagram"
+                                />
+                                Instagram
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="footer__copyright">© 2026 Fabian Salcedo</p>
+        </footer>
+    </body>
 </html>
